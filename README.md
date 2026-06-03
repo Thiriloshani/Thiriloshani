@@ -109,29 +109,6 @@ Focused on renewable energy generation, waste utilization, and environmental sus
 * IBM Data Science & AI
 * IBM SkillsBuild – Customer Engagement & AI
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Thiriloshani&show_icons=true&theme=transparent&hide_border=true"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiriloshani&layout=compact&theme=transparent&hide_border=true"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Thiriloshani&theme=transparent&hide_border=true"/>
-
-</div>
-
----
 
 ## 🌱 Currently Learning
 
